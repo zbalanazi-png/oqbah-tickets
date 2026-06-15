@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سجل متابعة بلاغات الدعم الموحد</title>
+    <style>
+        :root {
+            --primary-color: #006A4E; /* الأخضر الرسمي للوزارة */
+            --secondary-color: #D4AF37; /* الذهبي */
+            --bg-color: #F8F9FA;
+            --white: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--secondary-color);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        header h1 { margin: 5px 0; font-size: 24px; }
+        header h2 { margin: 5px 0; font-size: 18px; font-weight: normal; color: var(--secondary-color); }
+        header p { margin: 5px 0; font-size: 14px; opacity: 0.9; }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        @media (max-width: 900px) {
+            .grid-layout { grid-template-columns: 1fr; }
+        }
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            padding: 20px;
+            border-top: 4px solid var(--primary-color);
+        }
+        .card-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        .btn-container {
+            text-align: center;
+            padding: 40px 10px;
+            background: #fafafa;
+            border-radius: 8px;
+            border: 1px dashed #ccc;
+            margin-top: 10px;
+        }
+        .btn-link {
+            display: inline-block;
+            background-color: #006A4E;
+            color: white;
+            padding: 15px 35px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+        iframe {
+            width: 100%;
+            height: 650px;
+            border: none;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 5px;
+            background-color: #eee;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الهيدر الرسمي وشعارات الهوية مخصصة للنظام الجديد -->
+    <header>
+        <h1>وزارة التعليم - المملكة العربية السعودية</h1>
+        <h2>الإدارة العامة للتعليم بمنطقة الحدود الشمالية</h2>
+        <h3>مدرسة عقبة بن نافع الابتدائية</h3>
+        <p>سجل متابعة بلاغات الدعم الموحد الإلكتروني</p>
+    </header>
+
+    <div class="container">
+        <div class="grid-layout">
+            
+            <!-- القسم الأول: الزر التفاعلي لرفع بلاغ جديد -->
+            <div class="card">
+                <div class="card-title">🛠️ تسجيل بلاغ دعم فني جديد</div>
+                <div class="btn-container">
+                    <p style="font-size: 16px; margin-bottom: 20px; color: #555; line-height: 1.6;">
+                        لرفع بلاغ صيانة أو دعم فني موحد للإدارة، يرجى الضغط على الزر أدناه لتعبئة تفاصيل البلاغ فوراً:
+                    </p>
+                    <!-- استبدل الرابط أدناه برابط نموذج جوجل العادي الجديد الخاص بك -->
+                    <a href="ضع_رابط_نموذج_جوجل_الجديد_هنا" target="_blank" class="btn-link">
+                        📥 اضغط هنا لتسجيل البلاغ الموحد
+                    </a>
+                </div>
+            </div>
+
+            <!-- القسم الثاني: لوحة المؤشرات التفاعلية للبلاغات -->
+            <div class="card">
+                <div class="card-title">📊 داش بورد البلاغات والمتابعة الحية</div>
+                <!-- استبدل الرابط أدناه برابط تضمين لوحة Looker Studio الجديدة الخاصة بك -->
+                <iframe src="https://google.com">جاري التحميل...</iframe>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        جميع الحقوق محفوظة للمدرسة © 2026 - نظام متابعة بلاغات الدعم الموحد الذكي
+    </footer>
+
+</body>
+</html>
